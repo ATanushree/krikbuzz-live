@@ -1,0 +1,3 @@
+Krikbuzz Live is a mobile-first real-time cricket match centre with a continuously running demo match, ball-by-ball scoreboard and commentary, fan authentication, over predictions, leaderboard, fan chat and Ask the Match.
+Built with React/Vite, FastAPI, SQLAlchemy and PostgreSQL, using REST APIs and WebSockets for sequenced live delivery updates and reconnect replay.
+AI is used for asynchronous ball commentary and chat moderation when a Groq API key is configured; match Q&A is grounded in persisted match data to avoid invented statistics.
